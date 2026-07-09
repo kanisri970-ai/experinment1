@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+body{
+background:#f4f4f4;
+color:#333;
+}
+header{
+background:#0d6efd;
+color:white;
+text-align:center;
+padding:30px;
+}
+header h1{
+font-size:40px;
+}
+nav{
+}
+background:#222;
+text-align:center;
+padding:15px;
+nav a{
+color:white;
+text-decoration:none;
+margin:20px;
+font-size:18px;
+}
+nav a:hover{
+    color:yellow;
+}
+section{
+width:80%;
+margin:auto;
+padding:40px 0;
+}
+.card{
+background:white;
+padding:20px;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+ul{
+}
+margin-left:20px;
+.project{
+border-left:5px solid #0d6efd;
+padding-left:15px;
+margin-top:15px;
+}
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+button{
+background:#0d6efd;
+color:white;
+border:none;
+padding:10px 20px;
+cursor:pointer;
+border-radius:5px;
+}
+button:hover{
+background:green;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Kanisri S</h1>
+<p>Btech Information Technology</p>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<br>
+<p>
+I am an Information technology Student.
+I am passionate about Web Development, Programming, Cloud
+Computing, and Database Management. I enjoy learning new
+technologies and solving real-world problems.
+</p>
+</div>
+</section>
+<section id="education">
+<div class="card">
+<h2>Education</h2>
+<br>
+<h3>B.Tech Information Technology</h3>
+<p>Government College of Engineering, Thanjavur</p>
+<p>Graduated: 2025</p>
+<br>
+<h3>Higher Secondary</h3>
+<p>Carmel Higher Secondary School</p>
+<br>
+<h3>SSLC</h3>
+<p>Government High School</p>
+</div>
+</section>
+<section id="skills">
+<div class="card">
+<h2>Technical Skills</h2>
+<br>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Bootstrap</li>
+<li>Python</li>
+<li>SQL</li>
+<li>AWS Cloud</li>
+<li>Git & GitHub</li>
+</ul>
+</div>
+</section>
+<section id="projects">
+<div class="card">
+<h2>Projects</h2>
+<div class="project">
+<h3>Village Hub</h3>
+<p>
+A web application developed using HTML, CSS and JavaScript
+to connect village buyers and sellers.
+</p>
+</div>
+<div class="project">
+<h3>Wireless Power Transfer for Electric Vehicles</h3>
+<p>
+Final year engineering project using electromagnetic induction
+for wireless charging.
+</p>
+</div>
+</div>
+</section>
+<section id="contact">
+<div class="card">
+<h2>Contact</h2>
+<br>
+<p><strong>Name:</strong> VIBISH V A</p>
+<p><strong>Email:</strong> vibish@example.com</p>
+<p><strong>Phone:</strong> +91 9876543210</p>
+<p><strong>Location:</strong> Tamil Nadu, India</p>
+<br>
+<button onclick="message()">Hire Me</button>
+</div>
+</section>
+<footer>
+<p>© 2026 VIBISH V A | Portfolio Website</p>
+</footer>
+<script>
+function message()
+{
+alert("Thank you for visiting my portfolio!");
+}
+</script>
+</body>
+</html>
+
